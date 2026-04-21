@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+body {
+  @apply font-dm;
+}
+:root {
+  --color-primary: #1e1e1e;
+  --color-normal: #ffffff;
+  --color-secondary: #f7ca4e;
+
+  --font-dm: "DM Sans", sans-serif; /* ✅ added */
+}
+
+@theme {
+  --color-primary: var(--color-primary);
+  --color-normal: var(--color-normal);
+  --color-secondary: var(--color-secondary); /* ✅ fixed */
+  --font-dm: var(--font-dm); /* ✅ added */
+}
+
+h1 {
+  @apply font-dm font-bold text-[68px] leading-18 tracking-normal text-center text-normal;
+}
+
+.text-body {
+  @apply font-dm font-normal text-[20px] leading-[100%] tracking-normal text-center text-normal;
+}
