@@ -178,7 +178,7 @@ const Settings = () => {
 
             <div>
               <img
-                src={preview || "assets/nouser.webp"}
+                src={preview || "/assets/nouser.webp"}
                 alt="preview"
                 className="w-15 h-15  object-cover  border-0 rounded-full mt-2"
               />

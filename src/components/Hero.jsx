@@ -1,7 +1,6 @@
 import React from 'react'
 import Button from './Button';
 import { Link } from 'react-router-dom';
-import dashboard from '/assets/Dashboard.png'
 
 
 const Hero = () => {
@@ -19,7 +18,7 @@ const Hero = () => {
         <p className="text-white text-2xl">
           Join thousands of students to start coding now!
         </p>
-        <img src={dashboard} alt="dashboard" className="w-220" />
+        <img src="/assets/Dashboard.png" alt="dashboard" className="w-220" />
       </div>
     </div>
   );

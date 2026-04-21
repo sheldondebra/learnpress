@@ -15,7 +15,7 @@ const Dashboard = () => {
         <div className="flex gap-4 mt-5 w-full">
           <div className="flex bg-white rounded-xl shadow-sm">
             <img
-              src="assets/Course1.jpg"
+              src="/assets/Course1.jpg"
               alt="courseone"
               className="w-20 rounded-l-xl object-cover"
             />
@@ -36,7 +36,7 @@ const Dashboard = () => {
           </div>
           <div className="flex bg-white rounded-xl shadow-sm">
             <img
-              src="assets/Javascript.jpg"
+              src="/assets/Javascript.jpg"
               alt="courseone"
               className="w-20 rounded-l-xl object-cover"
             />

@@ -6,7 +6,7 @@ const InnerSection = () => {
   return (
     <div className="container mx-auto px-6 py-12 space-y-10 ">
       <div className="flex flex-col-reverse lg:flex-row  justify-between w-full  gap-10 items-center">
-        <img src="assets/lady1.png" alt="" width={494} />
+        <img src="/assets/lady1.png" alt="" width={494} />
         <div className="space-y-8 text-center lg:text-left max-w-2xl">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
             Collaborate & learn with our platform
@@ -35,7 +35,7 @@ const InnerSection = () => {
             <Button label="Get Started" variant="secondary" />
           </Link>
         </div>
-        <img src="assets/Lady2.png" alt="" width={494} />
+        <img src="/assets/Lady2.png" alt="" width={494} />
       </div>
     </div>
   );
